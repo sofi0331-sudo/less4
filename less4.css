@@ -1,0 +1,23 @@
+ol {
+    list-style-type: upper-roman;
+}
+
+ul li {
+    list-style-type: disc;
+}
+
+#ls {
+    width: 300px;
+    background-color: #ffccff;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+#list1 {
+    list-style-position: inside; 
+}
+
+#list2 {
+    list-style-position: outside; 
+    margin-left: 20px; 
+}
